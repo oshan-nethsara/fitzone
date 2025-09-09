@@ -1,0 +1,179 @@
+/* General Styling for About Us Page */
+body {
+  font-family: "Poppins", sans-serif;
+  color: #000000;
+}
+
+#about-hero {
+  background: url("../images/home-bg-2.jpg") no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+#about-hero .hero-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#about-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+#about-hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+/* Mission and Vision Section */
+#mission-vision {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+#mission-vision h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+#mission-vision p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Facilities Section */
+#facilities {
+  padding: 60px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+#facilities h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #000;
+}
+
+.facility-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.facility-card {
+  background-color: white;
+  color: #000;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.facility-card:hover {
+  transform: scale(1.05);
+}
+
+.facility-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.facility-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+/* Meet the Team Section */
+#team {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+#team h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #000;
+}
+
+.team-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.team-card {
+  background-color: white;
+  color: #000;
+  padding: 20px;
+  border-radius: 8px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.team-card:hover {
+  transform: scale(1.05);
+}
+
+.team-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.team-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+}
+
+.team-card p {
+  font-size: 1rem;
+  margin-bottom: 5px;
+  color: #000000;
+}
+
+/* Signup Call to Action */
+#signup-cta {
+  padding: 60px 20px;
+  background-color: #d40f0f;
+  color: white;
+  text-align: center;
+}
+
+#signup-cta h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+#signup-cta p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.cta-button {
+  background-color: white;
+  color: #881515;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+  background-color: #e5e5e5;
+}

@@ -1,0 +1,42 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #881515;
+  padding: 10px 20px;
+  color: white;
+  text-align: center;
+}
+
+header nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+header nav ul li {
+  margin: 0 15px;
+}
+
+header nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer p {
+  text-align: center;
+  color: #ffffff;
+}
+
+footer {
+  background-color: #000000;
+  padding: 10px 20px;
+  color: white;
+  text-align: center;
+}
